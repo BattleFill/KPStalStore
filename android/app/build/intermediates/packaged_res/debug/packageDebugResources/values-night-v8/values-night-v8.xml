@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StalStore" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/stal_primary</item>
+        <item name="colorPrimaryVariant">@color/stal_primary_dark</item>
+        <item name="colorSecondary">@color/stal_secondary</item>
+        <item name="android:statusBarColor">@color/stal_surface_dark</item>
+        <item name="android:navigationBarColor">@color/stal_surface_dark</item>
+        <item name="android:windowBackground">@color/stal_background_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/stal_text_primary_dark</item>
+    </style>
+</resources>

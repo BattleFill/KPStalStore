@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <color name="stal_primary">#FF6F32</color>
+    <color name="stal_primary_dark">#CC4E12</color>
+    <color name="stal_secondary">#3C465A</color>
+    <color name="stal_background_light">#FFFDF9</color>
+    <color name="stal_background_dark">#101218</color>
+    <color name="stal_surface_light">#FFFFFF</color>
+    <color name="stal_surface_dark">#1C1F26</color>
+    <color name="stal_outline">#99A1B3</color>
+    <color name="stal_text_primary_light">#10131A</color>
+    <color name="stal_text_secondary_light">#4A5366</color>
+    <color name="stal_text_primary_dark">#F5F6FA</color>
+    <color name="stal_text_secondary_dark">#C5CAD7</color>
+</resources>

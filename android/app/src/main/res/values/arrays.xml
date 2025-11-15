@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="item_category_options">
+        <item>@string/items_filter_category_any</item>
+        <item>@string/items_filter_category_weapon</item>
+        <item>@string/items_filter_category_armor</item>
+        <item>@string/items_filter_category_gadget</item>
+        <item>@string/items_filter_category_utility</item>
+    </string-array>
+
+    <string-array name="item_rarity_options">
+        <item>@string/items_filter_rarity_any</item>
+        <item>@string/items_filter_rarity_common</item>
+        <item>@string/items_filter_rarity_rare</item>
+        <item>@string/items_filter_rarity_epic</item>
+        <item>@string/items_filter_rarity_legendary</item>
+    </string-array>
+</resources>

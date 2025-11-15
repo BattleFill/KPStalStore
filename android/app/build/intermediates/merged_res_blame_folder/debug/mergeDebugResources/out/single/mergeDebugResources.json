@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_item_detail.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_item_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_chat.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\drawable_ic_attach.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\drawable\\ic_attach.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\drawable_message_received_bg.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\drawable\\message_received_bg.xml"
+    },
+    {
+        "merged": "com.stalstore.app-debug-35:/layout_item_item.xml.flat",
+        "source": "com.stalstore.app-main-37:/layout/item_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_item_lot.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\item_lot.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\drawable_bg_avatar_placeholder.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\drawable\\bg_avatar_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_item_review.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\item_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_lot_detail.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_lot_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\menu_items_menu.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\menu\\items_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_item_my_lot.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\item_my_lot.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_item_item.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\item_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\menu_item_detail_menu.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\menu\\item_detail_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_dialogs.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_dialogs.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_dialog_bid.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\dialog_bid.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\drawable_ic_send.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\drawable\\ic_send.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_dialog_change_username.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\dialog_change_username.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_dialog_contact_support.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\dialog_contact_support.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_create_lot.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_create_lot.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_dialog_report_user.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\dialog_report_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_item_dialog.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\item_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_dialog_change_password.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\dialog_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_item_message_sent.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\item_message_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_dialog_leave_review.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\dialog_leave_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\menu_bottom_navigation.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\menu\\bottom_navigation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_item_bid.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\item_bid.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_item_message_received.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\item_message_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\layout_activity_items.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\layout\\activity_items.xml"
+    },
+    {
+        "merged": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-debug-35:\\drawable_message_sent_bg.xml.flat",
+        "source": "C:\\Users\\Egor\\.gradle\\daemon\\8.4\\com.stalstore.app-main-37:\\drawable\\message_sent_bg.xml"
+    }
+]

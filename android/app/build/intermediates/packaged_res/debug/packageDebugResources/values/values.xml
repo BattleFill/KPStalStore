@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="item_category_options">
+        <item>@string/items_filter_category_any</item>
+        <item>@string/items_filter_category_weapon</item>
+        <item>@string/items_filter_category_armor</item>
+        <item>@string/items_filter_category_gadget</item>
+        <item>@string/items_filter_category_utility</item>
+    </string-array>
+    <string-array name="item_rarity_options">
+        <item>@string/items_filter_rarity_any</item>
+        <item>@string/items_filter_rarity_common</item>
+        <item>@string/items_filter_rarity_rare</item>
+        <item>@string/items_filter_rarity_epic</item>
+        <item>@string/items_filter_rarity_legendary</item>
+    </string-array>
+    <color name="stal_background_dark">#101218</color>
+    <color name="stal_background_light">#FFFDF9</color>
+    <color name="stal_outline">#99A1B3</color>
+    <color name="stal_primary">#FF6F32</color>
+    <color name="stal_primary_dark">#CC4E12</color>
+    <color name="stal_secondary">#3C465A</color>
+    <color name="stal_surface_dark">#1C1F26</color>
+    <color name="stal_surface_light">#FFFFFF</color>
+    <color name="stal_text_primary_dark">#F5F6FA</color>
+    <color name="stal_text_primary_light">#10131A</color>
+    <color name="stal_text_secondary_dark">#C5CAD7</color>
+    <color name="stal_text_secondary_light">#4A5366</color>
+    <string name="app_name">StalStore</string>
+    <string name="auth_required">Требуется авторизация</string>
+    <string name="bid_accept_error">Не удалось принять ставку</string>
+    <string name="bid_accept_success">Ставка принята</string>
+    <string name="bid_amount_invalid">Введите корректную сумму ставки</string>
+    <string name="bid_amount_required">Введите сумму ставки</string>
+    <string name="bid_amount_too_low">Ставка должна быть выше текущей цены</string>
+    <string name="bid_dialog_current_price_format">Текущая ставка: %1$s</string>
+    <string name="bid_message_length_error">Сообщение не должно превышать %1$d символов</string>
+    <string name="bid_reject_error">Не удалось отклонить ставку</string>
+    <string name="bid_reject_success">Ставка отклонена</string>
+    <string name="chat_create_error">Невозможно создать диалог</string>
+    <string name="continue_action">Продолжить</string>
+    <string name="create_account">Создать аккаунт</string>
+    <string name="create_lot_description_error">Описание должно быть не короче %1$d символов</string>
+    <string name="create_lot_error">Не удалось создать лот</string>
+    <string name="create_lot_price_error">Цена должна быть больше нуля</string>
+    <string name="create_lot_price_format_error">Введите цену в правильном формате</string>
+    <string name="create_lot_price_required">Укажите стартовую цену</string>
+    <string name="create_lot_success">Лот успешно создан</string>
+    <string name="create_lot_title_error">Название должно быть не короче %1$d символов</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="dialog_save">Сохранить</string>
+    <string name="dialogs_load_error">Не удалось загрузить чаты</string>
+    <string name="email_or_username">Email или ник</string>
+    <string name="error_generic">Что-то пошло не так. Попробуйте позже.</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="have_account">Уже есть аккаунт?</string>
+    <string name="items_card_action_cd">Подробнее</string>
+    <string name="items_card_icon_cd">Иконка предмета</string>
+    <string name="items_filter_category_any">Все категории</string>
+    <string name="items_filter_category_armor">Броня</string>
+    <string name="items_filter_category_gadget">Гаджеты</string>
+    <string name="items_filter_category_label">Категория</string>
+    <string name="items_filter_category_utility">Утилиты</string>
+    <string name="items_filter_category_weapon">Оружие</string>
+    <string name="items_filter_rarity_any">Все редкости</string>
+    <string name="items_filter_rarity_common">Обычная</string>
+    <string name="items_filter_rarity_epic">Эпическая</string>
+    <string name="items_filter_rarity_label">Редкость</string>
+    <string name="items_filter_rarity_legendary">Легендарная</string>
+    <string name="items_filter_rarity_rare">Редкая</string>
+    <string name="items_load_error">Не удалось загрузить предметы</string>
+    <string name="items_search_hint">Поиск предметов…</string>
+    <string name="loading">Загрузка...</string>
+    <string name="login">Войти</string>
+    <string name="login_error_invalid_format">Введите Email или логин (минимум 3 символа)</string>
+    <string name="login_subtitle">Войдите в StalStore, чтобы продолжить</string>
+    <string name="logout">Выйти</string>
+    <string name="lot_bid_button">Сделать ставку</string>
+    <string name="lot_bids_empty">Пока нет ставок</string>
+    <string name="lot_bids_error">Не удалось загрузить ставки</string>
+    <string name="lot_bids_title_with_count">Ставки (%1$d)</string>
+    <string name="lot_buy_button">Связаться</string>
+    <string name="lot_description_error_text">Описание должно быть не короче 10 символов</string>
+    <string name="lot_error_load">Не удалось загрузить лот</string>
+    <string name="lot_error_missing_id">Отсутствует ID лота</string>
+    <string name="lot_highest_bid_format">Макс. ставка: %1$s</string>
+    <string name="lot_price_error_text">Цена должна быть положительным числом</string>
+    <string name="lot_price_invalid_text">Введите корректное значение цены</string>
+    <string name="lot_seller_format">Продавец: %1$s</string>
+    <string name="lot_status_active">Активен</string>
+    <string name="lot_status_cancelled">Отменён</string>
+    <string name="lot_status_reserved">Резерв</string>
+    <string name="lot_status_sold">Продан</string>
+    <string name="lot_title_error_text">Название должно содержать минимум 3 символа</string>
+    <string name="lot_unknown_seller">Неизвестный продавец</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="password">Пароль</string>
+    <string name="password_empty_error">Введите пароль</string>
+    <string name="password_requirements">Пароль должен быть не короче %1$d символов, содержать строчную и заглавную буквы, а также цифру.</string>
+    <string name="profile_accepted_bids_format">Принятые ставки: %1$d</string>
+    <string name="profile_action_message">Написать</string>
+    <string name="profile_action_message_error">Не удалось открыть чат</string>
+    <string name="profile_action_report">Пожаловаться</string>
+    <string name="profile_action_report_error">Не удалось отправить жалобу</string>
+    <string name="profile_action_review">Оставить отзыв</string>
+    <string name="profile_action_review_error">Не удалось отправить отзыв</string>
+    <string name="profile_actions_title">Действия</string>
+    <string name="profile_active_lots_format">Активные лоты: %1$d</string>
+    <string name="profile_avatar_content_description">Аватар пользователя</string>
+    <string name="profile_change_avatar_button">Сменить аватар</string>
+    <string name="profile_change_avatar_error">Не удалось обновить аватар</string>
+    <string name="profile_change_avatar_success">Аватар обновлён</string>
+    <string name="profile_change_credentials_error">Не удалось обновить данные</string>
+    <string name="profile_change_password_button">Изменить пароль</string>
+    <string name="profile_change_password_success">Пароль обновлён</string>
+    <string name="profile_change_username_button">Изменить логин</string>
+    <string name="profile_change_username_hint">Новый логин</string>
+    <string name="profile_change_username_success">Логин обновлён</string>
+    <string name="profile_contact_support_button">Написать в поддержку</string>
+    <string name="profile_current_password_error">Введите текущий пароль</string>
+    <string name="profile_current_password_hint">Текущий пароль</string>
+    <string name="profile_joined_format">На платформе с %1$s</string>
+    <string name="profile_load_error">Не удалось загрузить профиль</string>
+    <string name="profile_my_lot_action_cancel">Снять</string>
+    <string name="profile_my_lot_action_cancel_success">Лот снят с продаж</string>
+    <string name="profile_my_lot_action_error">Не удалось обновить лот</string>
+    <string name="profile_my_lot_action_reserve">Резерв</string>
+    <string name="profile_my_lot_action_reserve_success">Лот перемещён в резерв</string>
+    <string name="profile_my_lot_action_sold">Продан</string>
+    <string name="profile_my_lot_action_sold_success">Лот помечен как проданный</string>
+    <string name="profile_my_lots_create_button">Создать лот</string>
+    <string name="profile_my_lots_empty">У вас еще нет лотов. Создайте первый прямо сейчас.</string>
+    <string name="profile_my_lots_error_load">Не удалось загрузить ваши лоты</string>
+    <string name="profile_my_lots_filter_active">Активные</string>
+    <string name="profile_my_lots_filter_all">Все</string>
+    <string name="profile_my_lots_filter_reserved">Резерв</string>
+    <string name="profile_my_lots_filter_sold">Продано</string>
+    <string name="profile_my_lots_image_cd">Превью лота</string>
+    <string name="profile_my_lots_title">Мои лоты</string>
+    <string name="profile_new_password_hint">Новый пароль</string>
+    <string name="profile_purchases_format">Покупок: %1$d</string>
+    <string name="profile_rating_format">Рейтинг: %1$.1f</string>
+    <string name="profile_rating_placeholder">Рейтинг: —</string>
+    <string name="profile_report_comment_error">Опишите проблему минимум в %1$d символов</string>
+    <string name="profile_report_comment_hint">Опишите проблему</string>
+    <string name="profile_report_dialog_title">Пожаловаться</string>
+    <string name="profile_report_submit">Отправить жалобу</string>
+    <string name="profile_report_success">Жалоба отправлена</string>
+    <string name="profile_review_comment_error">Комментарий должен быть не короче %1$d символов</string>
+    <string name="profile_review_comment_hint">Добавьте комментарий (необязательно)</string>
+    <string name="profile_review_dialog_title">Оставить отзыв</string>
+    <string name="profile_review_rating_error">Поставьте оценку от 1 до 5</string>
+    <string name="profile_review_rating_label">Оценка</string>
+    <string name="profile_review_rating_value">Оценка: %1$.1f</string>
+    <string name="profile_review_submit">Отправить отзыв</string>
+    <string name="profile_review_success">Отзыв отправлен</string>
+    <string name="profile_reviews_empty">Отзывов пока нет</string>
+    <string name="profile_reviews_title">Отзывы</string>
+    <string name="profile_sales_format">Продано лотов: %1$d</string>
+    <string name="profile_screen_title">Профиль</string>
+    <string name="profile_security_title">Безопасность</string>
+    <string name="profile_sold_lots_format">Проданные лоты: %1$d</string>
+    <string name="profile_stats_error">Не удалось загрузить статистику</string>
+    <string name="profile_support_dialog_title">Обращение в техподдержку</string>
+    <string name="profile_support_error">Не удалось отправить сообщение</string>
+    <string name="profile_support_message_hint">Опишите проблему</string>
+    <string name="profile_support_send">Отправить</string>
+    <string name="profile_support_success">Сообщение отправлено</string>
+    <string name="profile_total_bids_format">Всего ставок: %1$d</string>
+    <string name="profile_total_earnings_format">Заработано: %1$s</string>
+    <string name="profile_total_spent_format">Потрачено: %1$s</string>
+    <string name="profile_user_screen_title">Профиль пользователя</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="remember_me">Запомнить меня</string>
+    <string name="settings_close">Закрыть</string>
+    <string name="settings_theme_description">Выберите цветовую схему приложения</string>
+    <string name="settings_title">Настройки</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_settings">Тема приложения</string>
+    <string name="theme_system">Системное</string>
+    <string name="theme_updated_message">Тема обновлена</string>
+    <string name="username_error">Имя пользователя должно быть не короче 3 символов</string>
+    <style name="ProfileStatLabel" parent="@style/TextAppearance.Material3.BodyLarge">
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="Theme.StalStore" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/stal_primary</item>
+        <item name="colorPrimaryVariant">@color/stal_primary_dark</item>
+        <item name="colorSecondary">@color/stal_secondary</item>
+        <item name="android:statusBarColor">@color/stal_primary_dark</item>
+        <item name="android:navigationBarColor">@color/stal_surface_dark</item>
+        <item name="android:windowBackground">@color/stal_background_light</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/stal_text_primary_light</item>
+    </style>
+</resources>

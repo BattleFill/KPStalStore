@@ -1,0 +1,10 @@
+rootProject.name = "StalStore"
+include(":app")
+
+
+
+
+
+
+
+

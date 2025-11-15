@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: stalstore-api
+  datasource:
+    url: jdbc:postgresql://localhost:5432/stalstore
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          lob:
+            non_contextual_creation: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+security:
+  jwt:
+    secret: "change-me-in-prod-please-very-long-secret-key-256bits"
+    accessTtlMinutes: 30
+    refreshTtlDays: 7
